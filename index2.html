@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <!-- Titulo da pagina -->
+        <title>Atividade 3 - Aula 4</title>
+    </head>
+    <!-- Deixando o fundo preto -->
+    <body style="background-color: black;">
+        <script>
+            // primeira forma de usar função:
+            // primeiro declara que é uma função com function, depois o nome e os valores dentro dos "()"
+            function somar(a,b)
+            {
+                // retornando a soma de "a" e "b":
+                return a + b;
+            }
+
+            // mensagem na tela:
+            alert("Insira dois números para executar a soma de ambos os números!");
+
+            // pedindo os valores:
+            let num1 = parseInt(prompt("Informe o primeiro número..: "));
+            let num2 = parseInt(prompt("Informe o segundo número..: "));
+
+            // num1 está sendo o "a" da função enquanto o num2 ta sendo o "b"
+            // resultado recebendo a soma de ambos os números:
+            let resultado = somar(num1, num2);
+            // mostrando os valores e o resultado...
+            alert("A soma de " + num1 + "+" + num2 + " é: " + resultado);
+
+            alert("Insira dois números para executar a subtração de ambos os números!");
+
+            // criando função usando metodo arrow...
+            // primeiro declara como const, depois o nome da função, os valores e oq a função vai fazer
+            const subtração = (n1, n2) => {
+                // retornando a subtração de "a" e "b"
+                return n1 - n2
+            };
+
+            // pedindo os valores:
+            let valor1 = parseInt(prompt("Informe o primeiro número..: "));
+            let valor2 = parseInt(prompt("Informe o segundo número..: "));
+            // resultado recebendo o resultado do return da função:
+            let resultado2 = subtração(valor1, valor2);
+            // mostrando os valores e o resultado...
+            alert("O resultado da subtração de " + valor1 + "-" + valor2 + " é: " + resultado2);
+        </script>
+    </body>
+</html>
