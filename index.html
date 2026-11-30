@@ -1,92 +1,84 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
     <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <!-- Titulo da pagina -->
-        <title>Atividade 2 - Aula 3</title>
+        <title>Atividade 1 - Aula 2</title>
     </head>
-    <!-- Deixando o fundo da pagina preto -->
-    <body style = "background-color: black;">
+    <body>
+        <!-- Texto no topo da pagina -->
+        <h1>Atividade 1</h1>
+        
         <script>
-            // declarando antes do "do" para nao da problema no while != 0 por começar em 1
-            let opcao = 1;
-            do
+            // paseInt = so pode ser inserido numeros inteiro
+            // prompt = mostra
+            // let = diz que é variavel
+            // idade = nome da variavel
+            let idade = parseInt(prompt("Informe a sua idade: "));
+            let nota = parseInt(prompt("Informe a sua nota: "));
+            let nome = "Rafael";
+
+            while(idade <= 0)
             {
-                opcao = parseInt(prompt(
-                    "Escolha uma opção: \n\n"+ 
-                    "0 - Sair\n\n"+
-                    "1 - Com a estrutura while informe um número até que seja o 100!\n\n"+
-                    "2 - Com a estrutura for informe 9 pesos e descubra a sua categoria de peso masculino!"
-                ));
-                switch(opcao)
-                {
-                    case 0:
-                        alert("Até logo...");
+                alert("Informe uma idade que seja diferente ou maior que 0!");
+                idade = parseInt(prompt("Informe sua idade que seja positiva e maior que 0:"));
+            }
 
-                        // break = encerra um laço de repetição, no nosso caso encerra o case e volta pro menu
-                        break;
-                    case 1:
-                        let numero = parseInt(prompt("Informe um número que seja igual a 100: "));
+            // if das idades
+            if(idade >= 50)
+            {
+                alert("Você é idoso(a)!\n" +
+                    "Sua idade:" + idade + "\n"
+                );
+            }
+            else if(idade >= 18 && idade <= 49)
+            {
+                alert("Você é adulto(a)!\n" +
+                    "Sua idade: " + idade + "\n"
+                );
+            }
+            else if(idade <= 17 && idade >= 12)
+            {
+                alert("Você é adolescente!\n" +
+                    "Sua idade: " + idade + "\n"
+                );
+            }
+            else
+            {
+                alert("Você é criança!\n" +
+                    "Sua idade:" + idade + "\n"
+                );
+            }
 
-                        while(numero != 100)
-                        {
-                            alert("Esse número é diferente de 100!");
-                            numero = parseInt(prompt("Informe um número que seja igual a 100 por favor:"));
-                        }
-                        alert("Você digitou o número " + numero + "!!!");
+            // if das nota
+            if(nota >= 7 && nota >= 9)
+            {
+                alert("Excelente!\n" +
+                    "Você foi aprovado com a nota: " + nota + "\n"
+                );
+            }
+            else if(nota >= 5 && nota == 6)
+            {
+                alert("Putz...\n" +
+                    "Você está de recuperação com a nota: " + nota + "\n"
+                );
+            }
+            else
+            {
+                alert("Reprovado!\n" +
+                    "Você foi reprovado com a nota: " + nota + "\n"
+                );
+            }
 
-                        break;
-                    case 2:
-                        alert("Descubra qual é a sua categoria de peso masculino!")
-                        for(let i = 0; i < 9; i++)
-                        {
-                            let peso = parseFloat(prompt("Informe o seu peso: "));
-
-                            if(peso < 56.7)
-                            {
-                                alert("Com o peso de " + peso + " você é muito leve e não se encaixa em nenhuma categoria!");
-                            }
-                            else if(peso >= 120.2)
-                            {
-                                alert("Com o peso de " + peso + " você é peso pesado!");
-                            }
-                            else if(peso >= 93)
-                            {
-                                alert("Com o peso de " + peso + " você é meio-pesado!");
-                            }
-                            else if(peso >= 83.9)
-                            {
-                                alert("Com o peso de " + peso + " você é peso médio!");
-                            }
-                            else if(peso >= 77.1)
-                            {
-                                alert("Com o peso de " + peso + " você é peso meio-médio!");
-                            }
-                            else if(peso >= 70.3)
-                            {
-                                alert("Com o peso de " + peso + " você é peso leve!");
-                            }
-                            else if(peso >= 65.8)
-                            {
-                                alert("Com o peso de " + peso + " você é peso pena!");
-                            }
-                            else if(peso >= 61.2)
-                            {
-                                alert("Com o peso de " + peso + " você é peso galo!");
-                            }
-                            else if(peso >= 56.7)
-                            {
-                                alert("Com o peso de " + peso + " você é peso mosca!");
-                            }
-                            alert("Na " + (i + 1) + "ª pessoa foi inserido o peso: " + peso + "Kg");
-                        }
-                        
-                        break;
-                    default:
-                        alert("Informe um número valido!");
-                }
-            }while(opcao != 0);
+            // se o nome existe...
+            if(nome)
+            {
+                alert("Nome registrado no sistema: " + nome);
+            }
+            else
+            {
+                alert("Nenhum nome foi registrado no sistema!");
+            }
         </script>
     </body>
 </html>
