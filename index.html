@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Atividade 1 - Aula 2</title>
+    </head>
+    <body>
+        <!-- Texto no topo da pagina -->
+        <h1>Atividade 1</h1>
+        
+        <script>
+            // paseInt = so pode ser inserido numeros inteiro
+            // prompt = mostra
+            // let = diz que é variavel
+            // idade = nome da variavel
+            let idade = parseInt(prompt("Informe a sua idade: "));
+            let nota = parseInt(prompt("Informe a sua nota: "));
+            let nome = "Rafael";
+
+            while(idade <= 0)
+            {
+                alert("Informe uma idade que seja diferente ou maior que 0!");
+                idade = parseInt(prompt("Informe sua idade que seja positiva e maior que 0:"));
+            }
+
+            // if das idades
+            if(idade >= 50)
+            {
+                alert("Você é idoso(a)!\n" +
+                    "Sua idade:" + idade + "\n"
+                );
+            }
+            else if(idade >= 18 && idade <= 49)
+            {
+                alert("Você é adulto(a)!\n" +
+                    "Sua idade: " + idade + "\n"
+                );
+            }
+            else if(idade <= 17 && idade >= 12)
+            {
+                alert("Você é adolescente!\n" +
+                    "Sua idade: " + idade + "\n"
+                );
+            }
+            else
+            {
+                alert("Você é criança!\n" +
+                    "Sua idade:" + idade + "\n"
+                );
+            }
+
+            // if das nota
+            if(nota >= 7 && nota >= 9)
+            {
+                alert("Excelente!\n" +
+                    "Você foi aprovado com a nota: " + nota + "\n"
+                );
+            }
+            else if(nota >= 5 && nota == 6)
+            {
+                alert("Putz...\n" +
+                    "Você está de recuperação com a nota: " + nota + "\n"
+                );
+            }
+            else
+            {
+                alert("Reprovado!\n" +
+                    "Você foi reprovado com a nota: " + nota + "\n"
+                );
+            }
+
+            // se o nome existe...
+            if(nome)
+            {
+                alert("Nome registrado no sistema: " + nome);
+            }
+            else
+            {
+                alert("Nenhum nome foi registrado no sistema!");
+            }
+        </script>
+    </body>
+</html>
