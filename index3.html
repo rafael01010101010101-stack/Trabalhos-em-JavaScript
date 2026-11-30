@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <!-- Titulo da pagina -->
+        <title>Vetor em JavaScript</title>
+    </head>
+    <!-- Deixando o fundo preto -->
+    <body style="background-color: black;">
+        <script>
+            // variavel que vai receber a  opção que voce deseja acessar do menu
+            let opcao = 0;
+            // criando menu
+            do
+            {
+                // pedindo oque deseja acessar do menu...
+                opcao = parseInt(prompt(
+                    "Menu de opções: \n\n"+
+                    "0 - Sair \n\n"+
+                    "1 - Mostrar o vetor apenas...\n\n"+
+                    "2 - Insira valores em um vetor...\n\n"+
+                    "3 - Somando os valores inseridos no vetor...\n\n"+
+                    "Escolha uma das opções acima: "));
+                    // recebendo no switch
+                    switch(opcao)
+                    {
+                        case 0:
+                            alert("Até logo...");
+                            break;
+                        case 1:
+                            let vetor = [1,2,3];
+                            alert("Mostrando o vetor criado: " + vetor);
+                            break;
+                        case 2:
+                            // criando vetor apenas com tamanho fixo de 5:
+                            let vetor1 = new Array(5);
+                            // pedindo para inserir números até chega no valor maximo do vetor (5)...
+                            for(let i = 0; i < vetor1.length; i++)
+                            {
+                                // recebendo os valores informados ([i])...
+                                vetor1[i] = parseInt(prompt("Informe o " + (i+1) + "° valor do vetor: "));
+                            }
+                            // mostrando o vetor completo:
+                            alert("Seu vetor completo: " + vetor1);
+                            break;
+                        case 3:
+                            // criando vetor com tamanho fixo de 5:
+                            let vetor2 = new Array(3);
+                            // criando variavel soma do tipo inteira começando em 0:
+                            let soma = 0;
+                            // pedindo números até chegar no valor maximo do vetor (3):
+                            for(let i = 0; i < vetor2.length; i++)
+                            {
+                                // recebendo os valores informados ([i])...
+                                vetor2[i] = parseInt(prompt("Informe o " + (i + 1) + "° o valor do vetor: "));
+                                // somando tudo que está dentro do vetor e atribuindo a variavel soma:
+                                soma += vetor2[i];
+
+                            }
+                            // mostrando o vetor completo e a soma dos valores:
+                            alert("Seu vetor completo: " + vetor2 + "\n"+
+                                "Soma dos vetores: " + soma);
+                            break;
+                        default:
+                            alert("Informe um valor valido!");
+                            break;
+                    }
+            }while(opcao != 0);
+        </script>
+    </body>
+</html>
